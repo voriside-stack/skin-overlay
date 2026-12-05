@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "skin_overlay",
+  "version": "${version}",
+  "name": "Skin Overlay",
+  "description": "Drop PNG files into the skin_overlays folder and they get layered onto your own skin. Client side only.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.skinoverlay.SkinOverlayMod"]
+  },
+  "mixins": ["skin_overlay.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
